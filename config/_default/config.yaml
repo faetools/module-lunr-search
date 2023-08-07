@@ -1,0 +1,5 @@
+module:
+  imports:
+    - path: github.com/faetools/module-base
+    - path: github.com/faetools/module-jquery # lightbox
+    - path: github.com/faetools/module-auto-complete # search in sidebar

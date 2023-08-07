@@ -1,0 +1,15 @@
+github.com/faetools/module-auto-complete v0.0.0-20230806184746-2b49df990546/go.mod h1:2GusAVhtaKpw4K/EGtvgqY1gGzMZ9Vc72NADCIlJrmw=
+github.com/faetools/module-base v0.0.0-20230806161053-c54d308f69f4/go.mod h1:Br+9xuah2Mv6BULfzxd8In3GsPJqSz8rUZmD8EsaLx4=
+github.com/faetools/module-base v0.0.0-20230807153657-61a48f920c7f/go.mod h1:TQDjREBa67hoxvWXHA1nCe73vdBeI7p1grMwSWI75ys=
+github.com/faetools/module-clipboard v0.0.0-20230807010029-cdc5c042a9b1/go.mod h1:GZL0Njdwf/PvtobIceoGBBSfOD4N+0gvkOIjHxc7PhA=
+github.com/faetools/module-clipboard v0.0.0-20230807010943-ca0818563e5e/go.mod h1:GZL0Njdwf/PvtobIceoGBBSfOD4N+0gvkOIjHxc7PhA=
+github.com/faetools/module-clipboard v0.0.0-20230807145108-f1b0ebb8fca1/go.mod h1:GZL0Njdwf/PvtobIceoGBBSfOD4N+0gvkOIjHxc7PhA=
+github.com/faetools/module-clipboard v0.0.0-20230807145243-da81db089c68/go.mod h1:GZL0Njdwf/PvtobIceoGBBSfOD4N+0gvkOIjHxc7PhA=
+github.com/faetools/module-clipboard v0.0.0-20230807150634-5ef02b43f27f/go.mod h1:4B63WmbJ79sF0gBwrQiCaoqFG9cVcmjqfLpxazUm/nA=
+github.com/faetools/module-featherlight v0.0.0-20230806160743-fb479edaad53/go.mod h1:hwdqKrzGVhohQmVPBFG8YS86dDYIHx4arvlibtzsZ0g=
+github.com/faetools/module-featherlight v0.0.0-20230807150609-33ebb9aa37d9/go.mod h1:we2atDNdzVpBb44gnp9vVdabpsMdElAf/DA0QJoaZ6w=
+github.com/faetools/module-hljs-atom-one-dark-reasonable v0.0.0-20230806232201-734b90bf11ed/go.mod h1:+tX9QRpFdCVisTETm9RG49Jn/QRdPZOuueVesGdmlyY=
+github.com/faetools/module-hljs-atom-one-dark-reasonable v0.0.0-20230807150626-2616f5b9acb6/go.mod h1:8A6Wa31PlKJYNI0m+3nrWcaBpptjqmAb5dmtNwN8d88=
+github.com/faetools/module-jquery v0.0.0-20230807150553-5b24fb89bd70/go.mod h1:KADIRhV8or7f9W+p8K7CZs8c20ZekXVmNfzorIOmC9k=
+github.com/faetools/module-perfect-scrollbar v0.0.0-20230806160749-c19712d7343b/go.mod h1:KG6vQ0Frema/C2YDV/qjK2jUKzcmYSR4LkN6PQ/fhEI=
+github.com/faetools/module-perfect-scrollbar v0.0.0-20230807150616-e9a4c0129ce1/go.mod h1:fUR68qKkesVu9uum7/5Yz4Z8LzlWGWo6kxPbd6VQboQ=

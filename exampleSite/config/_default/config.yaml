@@ -1,0 +1,107 @@
+title: Example Learn Site
+module:
+  imports:
+    - path: github.com/faetools/theme-learn
+# languageCode: en-US
+defaultContentLanguage: en
+build:
+  writeStats: true
+# metaDataFormat: yaml
+defaultContentLanguageInSubdir: true
+Params:
+  description: This is my awesome site description!
+  logo: Authentic German Learning Academy logo.svg
+  editURL: >-
+    https://github.com/matcornic/hugo-theme-learn/edit/master/exampleSite/content/
+  author: Mathieu Cornic
+  showVisitedLinks: true
+  disableBreadcrumb: false
+  disableNextPrev: false
+  disableLandingPageButton: true
+  disableMermaid: false
+  customMermaidURL: 'https://unpkg.com/mermaid@8.8.0/dist/mermaid.min.js'
+  # titleSeparator: '::'
+timeout: 120s
+taxonomies: {}
+
+security:
+  http:
+    mediaTypes:
+      - image/jpeg
+
+# additional
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+Languages:
+  en:
+    title: Documentation for Hugo Learn Theme
+    weight: 1
+    languageName: English
+    params:
+      locale: en_US
+      landingPageName: <i class='fas fa-home'></i> Home
+    menu:
+      shortcuts:
+        - name: <i class='fab fa-fw fa-github'></i> GitHub repo
+          identifier: ds
+          url: 'https://github.com/matcornic/hugo-theme-learn'
+          weight: 10
+        - name: <i class='fas fa-fw fa-camera'></i> Showcases
+          url: showcase
+          weight: 11
+        - name: <i class='fas fa-fw fa-bookmark'></i> Hugo Documentation
+          identifier: hugodoc
+          url: 'https://gohugo.io/'
+          weight: 20
+        - name: <i class='fas fa-fw fa-bullhorn'></i> Credits
+          url: /credits
+          weight: 30
+  fr:
+    title: Documentation du thème Hugo Learn
+    weight: 2
+    languageName: Français
+    params:
+      locale: fr_FR
+      landingPageName: <i class='fas fa-home'></i> Accueil
+    menu:
+      shortcuts:
+        - name: <i class='fab fa-fw fa-github'></i> Repo GitHub
+          identifier: ds
+          url: 'https://github.com/matcornic/hugo-theme-learn'
+          weight: 10
+        - name: <i class='fas fa-fw fa-camera'></i> Vitrine
+          url: /showcase
+          weight: 11
+        - name: <i class='fas fa-fw fa-bookmark'></i> Documentation Hugo
+          identifier: hugodoc
+          url: 'https://gohugo.io/'
+          weight: 20
+        - name: <i class='fas fa-fw fa-bullhorn'></i> Crédits
+          url: /credits
+          weight: 30
+  zh:
+    title: Hugo 主题的 Learn 文档
+    weight: 3
+    languageName: 简体中文
+    params:
+      locale: zh_CN
+      landingPageName: <i class='fas fa-home'></i> 家
+    menu:
+      shortcuts:
+        - name: <i class='fab fa-fw fa-github'></i> GitHub 仓库
+          identifier: ds
+          url: 'https://github.com/matcornic/hugo-theme-learn'
+          weight: 10
+        - name: <i class='fas fa-fw fa-camera'></i> 展示区
+          url: /showcase
+          weight: 11
+        - name: <i class='fas fa-fw fa-bookmark'></i> Hugo 文档
+          identifier: hugodoc
+          url: 'https://gohugo.io/'
+          weight: 20
+        - name: <i class='fas fa-fw fa-bullhorn'></i> 鸣谢
+          url: /credits
+          weight: 30
