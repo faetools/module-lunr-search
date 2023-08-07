@@ -1,12 +1,25 @@
-[{{ range $index, $page := .Site.Pages }}
-{{- if ne $page.Type "json" -}}
-{{- if and $index (gt $index 0) -}},{{- end }}
-{
-	"uri": "{{ $page.Permalink }}",
-	"title": "{{ htmlEscape $page.Title}}",
-	"tags": [{{ range $tindex, $tag := $page.Params.tags }}{{ if $tindex }}, {{ end }}"{{ $tag| htmlEscape }}"{{ end }}],
-	"description": "{{ htmlEscape .Description}}",
-	"content": {{$page.Plain | jsonify}}
-}
+{{- $data := slice -}}
+
+{{- range .Site.Pages -}}
+	{{- $s := newScratch -}}
+	{{- $s.Set "uri" .RelPermalink -}}
+	{{- $s.Set "title" (htmlEscape .Title) -}}
+	{{- with .Params.tags -}}
+		{{- $s.Set "tags" . -}}
+	{{- end -}}
+	{{- with .Description -}}
+		{{- $s.Set "description" (htmlEscape .) -}}
+	{{- end -}}
+
+	{{- /* Remove dynamic content because it might be premium. */ -}}
+	{{- $content := .Plain | replaceRE `(?s)\[\[.*$` "" }}
+
+	{{- /* Trim whitespace. */ -}}
+	{{- $content = trim $content "\n" -}}
+
+	{{- $s.Set "content" $content -}}
+
+	{{- $data = $data | append $s.Values -}}
 {{- end -}}
-{{- end -}}]
+
+{{- jsonify $data -}}
