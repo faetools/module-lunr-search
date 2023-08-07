@@ -1,0 +1,16 @@
+{{ define "main" }}
+
+{{ partial "search" . }}
+
+{{ with .Pages }}
+<h2>Pages:</h2>
+<ul>
+	{{ range . }}
+		<li><a href="{{.RelPermalink}}">{{.Title}}</a></li>
+	{{ end }}
+</ul>
+{{end}}
+
+{{ .Content }}
+
+{{ end }}
