@@ -15,9 +15,9 @@ A notice disclaimer
 
 renders as
 
-{{% notice note %}}
+
 A notice disclaimer
-{{% /notice %}}
+
 
 ### Info
 
@@ -29,9 +29,9 @@ An information disclaimer
 
 renders as
 
-{{% notice info %}}
+
 An information disclaimer
-{{% /notice %}}
+
 
 ### Tip
 
@@ -43,9 +43,9 @@ A tip disclaimer
 
 renders as
 
-{{% notice tip %}}
+
 A tip disclaimer
-{{% /notice %}}
+
 
 ### Warning
 
@@ -57,6 +57,5 @@ A warning disclaimer
 
 renders as
 
-{{% notice warning %}}
+
 A warning disclaimer
-{{% /notice %}}

@@ -12,5 +12,3 @@ Mais c'est probablement une mauvaise idée. Tout le monde utilise le Markdown pa
 Cependant, pour éviter les limitations, Hugo a créé les [shortcodes](https://gohugo.io/extras/shortcodes/). Un shortcode est un bout de code (*snippet*) dans une page.
 
 **Hugo-theme-learn** fournit de multiple shortcodes en plus de ceux existant.
-
-{{%children style="h2" description="true" %}}

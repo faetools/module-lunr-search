@@ -34,9 +34,9 @@ Organisez votre site comme n'importe quel autre [projet Hugo](https://gohugo.io/
     ├── _index.md                       <-- /
     └── premiere-page.md                <-- /premiere-page
 
-{{% notice note %}}
+
 Le fichier `_index.md` est obligatoire dans chaque dossier, c'est en quelque sorte votre page d'accueil pour le dossier.
-{{% /notice %}}
+
 
 ## Types
 

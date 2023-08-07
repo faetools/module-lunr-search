@@ -27,9 +27,9 @@ This theme defines the following partials :
 Create a new file in `layouts/partials/` named `logo.html`. Then write any HTML you want.
 You could use an `img` HTML tag and reference an image created under the *static* folder, or you could paste a SVG definition !
 
-{{% notice note %}}
+
 The size of the logo will adapt automatically
-{{% /notice %}}
+
 
 ## Change the favicon
 

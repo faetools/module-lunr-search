@@ -19,13 +19,13 @@ Just insert your mermaid code in the `mermaid` shortcode and that's it.
 
 renders as
 
-{{<mermaid align="left">}}
+
 graph LR;
     A[Hard edge] -->|Link text| B(Round edge)
     B --> C{Decision}
     C -->|One| D[Result one]
     C -->|Two| E[Result two]
-{{</mermaid>}}
+
 
 ## Sequence example
 
@@ -45,7 +45,7 @@ graph LR;
 
 renders as
 
-{{<mermaid>}}
+
 sequenceDiagram
     participant Alice
     participant Bob
@@ -57,7 +57,7 @@ sequenceDiagram
     John-->Alice: Great!
     John->Bob: How about you?
     Bob-->John: Jolly good!
-{{</mermaid>}}
+
 
 ## GANTT Example
 
@@ -82,7 +82,7 @@ sequenceDiagram
 
 renders as
 
-{{<mermaid>}}
+
 gantt
         dateFormat  YYYY-MM-DD
         title Adding GANTT diagram functionality to mermaid
@@ -98,7 +98,7 @@ gantt
         Future task in critical line        :crit, 5d
         Create tests for renderer           :2d
         Add to mermaid                      :1d
-{{</mermaid>}}
+
 
 
 ### Class example
@@ -123,7 +123,7 @@ gantt
 renders as
 
 
-{{<mermaid>}}
+
 classDiagram
   Class01 <|-- AveryLongClass : Cool
   Class03 *-- Class04
@@ -138,7 +138,7 @@ classDiagram
   Class01 : int chimp
   Class01 : int gorilla
   Class08 <--> C2: Cool label
-{{</mermaid>}}
+
 
 
 ### Git example
@@ -164,7 +164,7 @@ classDiagram
 
 renders as
 
-{{<mermaid>}}
+
 gitGraph:
 options
 {
@@ -181,7 +181,7 @@ end
   commit
   commit
   merge newbranch
-{{</mermaid>}}
+
 
 ### State Diagrams
 
@@ -198,7 +198,7 @@ end
 
 renders as
 
-{{<mermaid>}}
+
 stateDiagram-v2
   open: Open Door
   closed: Closed Door
@@ -207,4 +207,3 @@ stateDiagram-v2
   closed --> locked: Lock
   locked --> closed: Unlock
   closed --> open: Open
-{{</mermaid>}}

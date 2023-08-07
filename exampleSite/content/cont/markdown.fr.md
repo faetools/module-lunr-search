@@ -4,11 +4,11 @@ title: Syntaxe Markdown
 weight: 15
 ---
 
-{{% notice note %}}
+
 Cette page est une copie de la [doc de Grav](http://learn.getgrav.org/content/markdown).
 La seule différence porte sur la personalisation des images ([taille]({{< relref "#resizing-image" >}}), [ajout de classes CSS]({{< relref "#add-css-classes" >}})...)
 Pour des raisons évidentes, cette page n'a pas été traduites en français 😁
-{{% /notice%}}
+
 
 Let's face it: Writing content for the Web is tiresome. WYSIWYG editors help alleviate this task, but they generally result in horrible code, or worse yet, ugly web pages.
 
@@ -33,9 +33,9 @@ Grav ships with built-in support for [Markdown](http://daringfireball.net/projec
 
 Without further delay, let us go over the main elements of Markdown and what the resulting HTML looks like:
 
-{{% notice info %}}
+
 <i class="fas fa-bookmark"></i> Bookmark this page for easy future reference!
-{{% /notice %}}
+
 
 ## Headings
 
@@ -216,9 +216,9 @@ Renders to:
 
 ## Notices
 
-{{% notice note %}}
+
 The old mechanism for notices overriding the block quote syntax (`>>>`) has been deprecated.  Notices are now handled via a dedicated plugin called [Markdown Notices](https://github.com/getgrav/grav-plugin-markdown-notices)
-{{% /notice %}}
+
 
 ## Lists
 
@@ -479,20 +479,20 @@ Tables are created by adding pipes as dividers between each cell, and by adding 
 
 
 ```markdown
-| Option | Description |
-| ------ | ----------- |
+| Option | Description                                                               |
+| ------ | ------------------------------------------------------------------------- |
 | data   | path to data files to supply the data that will be passed into templates. |
-| engine | engine to be used for processing templates. Handlebars is the default. |
-| ext    | extension to be used for dest files. |
+| engine | engine to be used for processing templates. Handlebars is the default.    |
+| ext    | extension to be used for dest files.                                      |
 ```
 
 Renders to:
 
-| Option | Description |
-| ------ | ----------- |
+| Option | Description                                                               |
+| ------ | ------------------------------------------------------------------------- |
 | data   | path to data files to supply the data that will be passed into templates. |
-| engine | engine to be used for processing templates. Handlebars is the default. |
-| ext    | extension to be used for dest files. |
+| engine | engine to be used for processing templates. Handlebars is the default.    |
+| ext    | extension to be used for dest files.                                      |
 
 And this HTML:
 
@@ -522,18 +522,18 @@ And this HTML:
 Adding a colon on the right side of the dashes below any heading will right align text for that column.
 
 ```markdown
-| Option | Description |
-| ------:| -----------:|
-| data   | path to data files to supply the data that will be passed into templates. |
-| engine | engine to be used for processing templates. Handlebars is the default. |
-| ext    | extension to be used for dest files. |
+| Option |                                                               Description |
+| -----: | ------------------------------------------------------------------------: |
+|   data | path to data files to supply the data that will be passed into templates. |
+| engine |    engine to be used for processing templates. Handlebars is the default. |
+|    ext |                                      extension to be used for dest files. |
 ```
 
-| Option | Description |
-| ------:| -----------:|
-| data   | path to data files to supply the data that will be passed into templates. |
-| engine | engine to be used for processing templates. Handlebars is the default. |
-| ext    | extension to be used for dest files. |
+| Option |                                                               Description |
+| -----: | ------------------------------------------------------------------------: |
+|   data | path to data files to supply the data that will be passed into templates. |
+| engine |    engine to be used for processing templates. Handlebars is the default. |
+|    ext |                                      extension to be used for dest files. |
 
 ## Links
 

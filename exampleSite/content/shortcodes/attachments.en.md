@@ -5,7 +5,7 @@ description : "The Attachments shortcode displays a list of files attached to a 
 
 The Attachments shortcode displays a list of files attached to a page.
 
-{{% attachments /%}}
+
 
 ## Usage
 
@@ -35,11 +35,11 @@ That's all!
 
 ### Parameters
 
-| Parameter | Default | Description |
-|:--|:--|:--|
-| title | "Attachments" | List's title  |
-| style | "" | Choose between "orange", "grey", "blue" and "green" for nice style |
-| pattern | ".*" | A regular expression, used to filter the attachments by file name. The **pattern** parameter value must be a [regular expression](https://en.wikipedia.org/wiki/Regular_expression). |
+| Parameter | Default       | Description                                                                                                                                                                          |
+| :-------- | :------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| title     | "Attachments" | List's title                                                                                                                                                                         |
+| style     | ""            | Choose between "orange", "grey", "blue" and "green" for nice style                                                                                                                   |
+| pattern   | ".*"          | A regular expression, used to filter the attachments by file name. The **pattern** parameter value must be a [regular expression](https://en.wikipedia.org/wiki/Regular_expression). |
 
 For example:
 
@@ -55,7 +55,7 @@ For example:
 
 renders as
 
-{{%attachments title="Related files" pattern=".*\.(pdf|mp4)$"/%}}
+
 
 #### Colored styled box
 
@@ -63,23 +63,21 @@ renders as
 
 renders as
 
-{{% attachments style="orange" /%}}
+
 
 
     {{%/*attachments style="grey" /*/%}}
 
-renders as 
+renders as
 
-{{% attachments style="grey" /%}}
+
 
     {{%/*attachments style="blue" /*/%}}
 
 renders as
 
-{{% attachments style="blue" /%}}
-    
+
+
     {{%/*attachments style="green" /*/%}}
 
 renders as
-
-{{% attachments style="green" /%}}
