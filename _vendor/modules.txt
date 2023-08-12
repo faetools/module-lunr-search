@@ -1,3 +1,4 @@
+# github.com/faetools/module-index v0.0.0-20230812163316-0bcedbdb6c2d
 # github.com/faetools/module-jquery v0.0.0-20230807150553-5b24fb89bd70
 # github.com/faetools/module-js-bundler v0.0.0-20230806223934-30fe84480377
 # github.com/faetools/module-auto-complete v0.0.0-20230811152853-21251be34430
