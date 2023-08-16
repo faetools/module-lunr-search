@@ -3,9 +3,14 @@ github.com/faetools/module-auto-complete v0.0.0-20230806184746-2b49df990546 h1:b
 github.com/faetools/module-auto-complete v0.0.0-20230806184746-2b49df990546/go.mod h1:2GusAVhtaKpw4K/EGtvgqY1gGzMZ9Vc72NADCIlJrmw=
 github.com/faetools/module-auto-complete v0.0.0-20230810232749-65d0e34a8434/go.mod h1:EETq4A7ciwGd5cYcv0sasOysZlkn9Xqg5vFWk77KOkY=
 github.com/faetools/module-auto-complete v0.0.0-20230811152853-21251be34430/go.mod h1:EETq4A7ciwGd5cYcv0sasOysZlkn9Xqg5vFWk77KOkY=
+github.com/faetools/module-auto-complete v0.0.0-20230816213824-2b8ec2edece2/go.mod h1:o6724rXdxoI3iiiQ2wRzGeG9iTyAGjpEOG7LWcc74R0=
 github.com/faetools/module-base v0.0.0-20230807153657-61a48f920c7f/go.mod h1:TQDjREBa67hoxvWXHA1nCe73vdBeI7p1grMwSWI75ys=
 github.com/faetools/module-css-bundler v0.0.0-20230806160733-3f0ebec196fd/go.mod h1:OHlXHDVSwAnDaIvg8L4EFzMBk6TC8tO7E0AJW7tHyEs=
+github.com/faetools/module-css-bundler v0.0.0-20230816213753-ba85604b3e24/go.mod h1:8TA5Dubk4LaYDpG/zFQzKNT1zfNcGMsp0URgIih5pes=
 github.com/faetools/module-index v0.0.0-20230812163622-371587045a27/go.mod h1:o2mmuGdBx94SE9ypvt8YyxcLy7W2DddAEHZ0Z7xe/JI=
+github.com/faetools/module-index v0.0.0-20230816213826-9117ea3053e8/go.mod h1:dPj5uD9gbMesK7q4GnHTu/ZUsbAUDuoBUYikdAdO08U=
 github.com/faetools/module-jquery v0.0.0-20230807150553-5b24fb89bd70/go.mod h1:KADIRhV8or7f9W+p8K7CZs8c20ZekXVmNfzorIOmC9k=
+github.com/faetools/module-jquery v0.0.0-20230816213746-017b40e16f9d/go.mod h1:tfzCw+sm/i0SafiN2qHV6lciPKARsHFdu7K4E5+ys2s=
 github.com/faetools/module-js-bundler v0.0.0-20230806160722-17eed9b61149/go.mod h1:EvQV79t+yk0uflO/Mp622FFN13k3yenpgPoGvBzaYBM=
 github.com/faetools/module-js-bundler v0.0.0-20230806223934-30fe84480377/go.mod h1:EvQV79t+yk0uflO/Mp622FFN13k3yenpgPoGvBzaYBM=
+github.com/faetools/module-js-bundler v0.0.0-20230816213737-d4f6daee9a95/go.mod h1:Ty+OVxzJtqB9JNo9P3p/ZCmaPtVwNo6alkcFscTremQ=
