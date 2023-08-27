@@ -5,6 +5,6 @@ go 1.21.0
 replace github.com/faetools/module-lunr-search => ../
 
 require (
-	github.com/faetools/module-auto-complete v0.0.0-20230825170742-e955143b31ae // indirect
+	github.com/faetools/module-auto-complete v0.0.0-20230827213500-5d42a341ccf4 // indirect
 	github.com/faetools/module-lunr-search v0.0.0-20230807224055-1c291510d422 // indirect
 )
