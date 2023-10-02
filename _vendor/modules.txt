@@ -3,4 +3,4 @@
 # github.com/faetools/module-js-bundler v0.0.0-20230929213215-7c272383d072
 # github.com/faetools/module-auto-complete v0.0.0-20231002174930-39b79214e261
 # github.com/faetools/module-css-bundler v0.0.0-20230929213230-863263410341
-# github.com/faetools/font-font-awesome v0.0.0-20230929213424-4a6b427162c1
+# github.com/faetools/font-font-awesome v0.0.0-20231002175044-3a3ae29f5ac5
