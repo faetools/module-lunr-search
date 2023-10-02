@@ -1,7 +1,7 @@
-github.com/faetools/font-font-awesome v0.0.0-20230827213613-ad04bf4d9bf2 h1:IdGj5EGeEOlLJHgEaECW6pl8Fab9/PYqL75TlPiEBuc=
-github.com/faetools/font-font-awesome v0.0.0-20230827213613-ad04bf4d9bf2/go.mod h1:9FkahvojBfHdkrx+BUB/vkjVPVDkOSqIRXrwWeSzO5Q=
-github.com/faetools/module-auto-complete v0.0.0-20230929213300-a1f84afecef9 h1:5IBbPNjK492e2QE435LPNTJq78pKrjnoWCd4s3DWHKU=
-github.com/faetools/module-auto-complete v0.0.0-20230929213300-a1f84afecef9/go.mod h1:FjRP0We/P4ZhkN3heGRw6GRh4ZD38D9EhQpivJdm/dA=
+github.com/faetools/font-font-awesome v0.0.0-20230929213424-4a6b427162c1 h1:v6pDzNVakOcw713deNoq2SJicq1LOh8lF5Tu+TiBFfk=
+github.com/faetools/font-font-awesome v0.0.0-20230929213424-4a6b427162c1/go.mod h1:ZNBw0Mn7Drc3dokfsKzi9fRl2C2zfn6Oo3wMn4UYql4=
+github.com/faetools/module-auto-complete v0.0.0-20231002174930-39b79214e261 h1:FfAKwsA0Ra2d1ORUYJBe01D8HHPpNMvF0VfWNANS1JA=
+github.com/faetools/module-auto-complete v0.0.0-20231002174930-39b79214e261/go.mod h1:FjRP0We/P4ZhkN3heGRw6GRh4ZD38D9EhQpivJdm/dA=
 github.com/faetools/module-css-bundler v0.0.0-20230929213230-863263410341/go.mod h1:3Rp3P4jkeOuX7Z1wnIoSEB3ayKI0p9EuFoinKNKD3Jo=
 github.com/faetools/module-index v0.0.0-20230929213303-500c31e59ec1 h1:jAGa3s7s5OJMATNWzN4Jr5+7CrLKTFsgLtYPcGSOEY0=
 github.com/faetools/module-index v0.0.0-20230929213303-500c31e59ec1/go.mod h1:/ojWex2IKmPPzFB4VvZge6zM+9AdrAlEIVnBSYxYGXA=
