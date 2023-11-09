@@ -1,10 +1,10 @@
 module github.com/faetools/module-lunr-search
 
-go 1.21.1
+go 1.21.3
 
 require (
-	github.com/faetools/font-font-awesome v0.0.0-20231031001502-206bfc391e7c // indirect
-	github.com/faetools/module-auto-complete v0.0.0-20231104022306-91fd35144696 // indirect
-	github.com/faetools/module-index v0.0.0-20231031001301-59ef2c619940 // indirect
-	github.com/faetools/module-jquery v0.0.0-20231031001143-de22ed240092 // indirect
+	github.com/faetools/font-font-awesome v0.0.0-20231104022416-f9092566fdee // indirect
+	github.com/faetools/module-auto-complete v0.0.0-20231109191550-4c64899864a1 // indirect
+	github.com/faetools/module-index v0.0.0-20231109191553-2c8a82330b9e // indirect
+	github.com/faetools/module-jquery v0.0.0-20231109191505-323fe57bb999 // indirect
 )

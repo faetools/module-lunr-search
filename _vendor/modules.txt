@@ -1,6 +1,6 @@
-# github.com/faetools/module-index v0.0.0-20231031001301-59ef2c619940
-# github.com/faetools/module-jquery v0.0.0-20231031001143-de22ed240092
-# github.com/faetools/module-js-bundler v0.0.0-20231031001131-5b010b1b241b
-# github.com/faetools/module-auto-complete v0.0.0-20231104022306-91fd35144696
-# github.com/faetools/module-css-bundler v0.0.0-20231031001203-879352a4e6fa
-# github.com/faetools/font-font-awesome v0.0.0-20231031001502-206bfc391e7c
+# github.com/faetools/module-index v0.0.0-20231109191553-2c8a82330b9e
+# github.com/faetools/module-jquery v0.0.0-20231109191505-323fe57bb999
+# github.com/faetools/module-js-bundler v0.0.0-20231109191457-fbb790cfec4c
+# github.com/faetools/module-auto-complete v0.0.0-20231109191550-4c64899864a1
+# github.com/faetools/module-css-bundler v0.0.0-20231109191516-f0587cdbe30c
+# github.com/faetools/font-font-awesome v0.0.0-20231104022416-f9092566fdee
