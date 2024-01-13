@@ -30,6 +30,8 @@ github.com/faetools/module-auto-complete v0.0.0-20231109191550-4c64899864a1/go.m
 github.com/faetools/module-auto-complete v0.0.0-20231128153640-fb4ee7321133/go.mod h1:/ylXKkIkQ9rUckQcdnHxJYHbmO3QI6rQEVIdK2M+a9A=
 github.com/faetools/module-auto-complete v0.0.0-20231201230955-7b26db62e606/go.mod h1:fkI0uwFJecL7sgXiKFPBwnNHmnSk/Ldv3Deziul5ywM=
 github.com/faetools/module-auto-complete v0.0.0-20231219154612-87d30ce1da07/go.mod h1:4NqYTpmOYp66VVGJvHl9Oq45DYs2Ttz1D/flqjvLjIA=
+github.com/faetools/module-auto-complete v0.0.0-20240113161503-684759b913d0 h1:oDxXJAVIg+3bmOxEayvOPdk2gxbLMuLaMWRblBvH0N0=
+github.com/faetools/module-auto-complete v0.0.0-20240113161503-684759b913d0/go.mod h1:4NqYTpmOYp66VVGJvHl9Oq45DYs2Ttz1D/flqjvLjIA=
 github.com/faetools/module-base v0.0.0-20230807153657-61a48f920c7f/go.mod h1:TQDjREBa67hoxvWXHA1nCe73vdBeI7p1grMwSWI75ys=
 github.com/faetools/module-css-bundler v0.0.0-20230806160733-3f0ebec196fd/go.mod h1:OHlXHDVSwAnDaIvg8L4EFzMBk6TC8tO7E0AJW7tHyEs=
 github.com/faetools/module-css-bundler v0.0.0-20230816213753-ba85604b3e24/go.mod h1:8TA5Dubk4LaYDpG/zFQzKNT1zfNcGMsp0URgIih5pes=
