@@ -5,6 +5,11 @@ go 1.23.2
 replace github.com/faetools/module-lunr-search => ../
 
 require (
-	github.com/faetools/module-auto-complete v0.0.0-20241224005438-915fad0bcdda // indirect
+	github.com/faetools/font-font-awesome v0.0.0-20261218171152-57f1d516eeae // indirect
+	github.com/faetools/module-auto-complete v0.0.0-20261218171217-7a026d322ad6 // indirect
+	github.com/faetools/module-css-bundler v0.0.0-20241224005301-6c1c2d2eee90 // indirect
+	github.com/faetools/module-index v0.0.0-20261218170552-1b66a145eacd // indirect
+	github.com/faetools/module-jquery v0.0.0-20261218170819-4eeba7b90e2e // indirect
+	github.com/faetools/module-js-bundler v0.0.0-20261218170622-9cd49d89ad25 // indirect
 	github.com/faetools/module-lunr-search v0.0.0-20230807224055-1c291510d422 // indirect
 )
