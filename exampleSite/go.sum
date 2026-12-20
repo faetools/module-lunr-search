@@ -6,6 +6,8 @@ github.com/faetools/font-font-awesome v0.0.0-20261219231034-54d21ace0e75 h1:FXYm
 github.com/faetools/font-font-awesome v0.0.0-20261219231034-54d21ace0e75/go.mod h1:M9s/0Bh+UlrfDQdKMpOKgKEa2r2tsJhVgsJXfgah4P4=
 github.com/faetools/font-font-awesome v0.0.0-20261220023931-ad0984039dc9 h1:XFflyo7oGBm1ZCfQQAiSKxj1VIUckEAIPLgvBZ3ueRQ=
 github.com/faetools/font-font-awesome v0.0.0-20261220023931-ad0984039dc9/go.mod h1:d8q9dXMauGSCQwG5Rt+797K9LHK3nRuBUowvIyjWihs=
+github.com/faetools/font-font-awesome v0.0.0-20261220171343-a713990eaee7 h1:VP9fHDQa9BXL2vP3Q5u3NU/uoSxrfRaKadrjhSB4jsw=
+github.com/faetools/font-font-awesome v0.0.0-20261220171343-a713990eaee7/go.mod h1:o8a7VbPWoRzAAtqBehjGDtfl+zEgwLJlCnvtX5N4me8=
 github.com/faetools/module-auto-complete v0.0.0-20241224005438-915fad0bcdda h1:QYrllZWdc6Hx/ZymRLJZ1g80GgpjdEqYhInX0+hbx9Y=
 github.com/faetools/module-auto-complete v0.0.0-20241224005438-915fad0bcdda/go.mod h1:HvCyAICVSrbtb2OLMBROcxeIyk13yMoK8s2uHekdz30=
 github.com/faetools/module-auto-complete v0.0.0-20261218171217-7a026d322ad6 h1:oGaE3SsF5dvRWE8qLvBeUOLPnqJ11g2oAiUUuMBtaQ8=
@@ -16,12 +18,16 @@ github.com/faetools/module-auto-complete v0.0.0-20261219231041-d46843d61657 h1:K
 github.com/faetools/module-auto-complete v0.0.0-20261219231041-d46843d61657/go.mod h1:kSPoQhUHcgcUkwlwoJNOQOgu/QSzgKBn5nFXTjtahEA=
 github.com/faetools/module-auto-complete v0.0.0-20261220023901-ecf5ee2c9079 h1:/vbxm5ttZmmB7cYrf5vtRzaFWm5KqgEDr3PD7u2/mlQ=
 github.com/faetools/module-auto-complete v0.0.0-20261220023901-ecf5ee2c9079/go.mod h1:rFIkxCA3hCaia/U3MEnas//xmVpbirnyOWL1TFNhRzo=
+github.com/faetools/module-auto-complete v0.0.0-20261220171215-063a9b7d8aed h1:vPQ6X/7fO322NxkBWqomvLoF9e1NBU5SUY+dWvkJoB8=
+github.com/faetools/module-auto-complete v0.0.0-20261220171215-063a9b7d8aed/go.mod h1:AM99jZ/oTNqtZ72+UE/JqmoQppH7KldPj7J8bXZlTEE=
 github.com/faetools/module-css-bundler v0.0.0-20241224005301-6c1c2d2eee90 h1:eWYRprPKyeoK7gsblPMiFyx9KnmLFH7YvLbFSu/Heuw=
 github.com/faetools/module-css-bundler v0.0.0-20241224005301-6c1c2d2eee90/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
 github.com/faetools/module-css-bundler v0.0.0-20261219230631-197e4744643f h1:j75t2ggnPEk5KJZGxcwYuK9DtREvbMEMz77iQQTy2pQ=
 github.com/faetools/module-css-bundler v0.0.0-20261219230631-197e4744643f/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
 github.com/faetools/module-css-bundler v0.0.0-20261220023603-2c9f0c1c6519 h1:zmrkKRpedg+PU6xmampbDZLjohNBKSpHUZLLhWq3KKs=
 github.com/faetools/module-css-bundler v0.0.0-20261220023603-2c9f0c1c6519/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
+github.com/faetools/module-css-bundler v0.0.0-20261220170757-b929b867c309 h1:mZt61+HcPKioUuNJaWyGdVwOV1IgoLe5H+12bKvIsGM=
+github.com/faetools/module-css-bundler v0.0.0-20261220170757-b929b867c309/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
 github.com/faetools/module-index v0.0.0-20261218170552-1b66a145eacd h1:ot6HfhC1AlC5em0kR8pgIw4rNGDFWIs70LuqGfOivIk=
 github.com/faetools/module-index v0.0.0-20261218170552-1b66a145eacd/go.mod h1:ajW7EbbESKprFoppSWqzaISt7GDdLfHmEBrSzXlK0n0=
 github.com/faetools/module-index v0.0.0-20261219050424-2bd58ed2810a h1:8Bcp3pC1hYGhb6P9iNnOsCEprLkXXjz6WnQqe4qGT1Q=
