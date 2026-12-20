@@ -1,21 +1,20 @@
 <!DOCTYPE html>
 <head>
-<html lang="{{ .Site.Language.Locale | default "en" }}">
-<title>{{ if .Title }}{{ .Title }} | {{ end }}{{ .Site.Title }}</title>
-<meta charset="utf-8">
-{{- if or .Description .Site.Params.description }}
-<meta name="description" content="{{ .Description | default .Site.Params.description }}">
-{{- end }}
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-{{ partial "head/css" . }}
-</head>
+	<html lang="{{ .Site.Language.Locale | default "en" }}">
+		<title>{{ if .Title }}{{ .Title }} | {{ end }}{{ .Site.Title }}</title>
+		<meta charset="utf-8">
+		{{- if or .Description .Site.Params.description }}
+			<meta name="description" content="{{ .Description | default .Site.Params.description }}">
+		{{- end }}
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		{{ partial "head/css" . }}
+	</head>
 
+	<body>
+		{{- block "main" . }}{{- end }}
 
-<body>
-	{{- block "main" . }}{{- end }}
-
-	{{/* It's recommended to include the javascript at the bottom of the page before the closing </body> tag. */}}
-	{{ partial "footer/js" . }}
-</body>
+		{{/* It's recommended to include the javascript at the bottom of the page before the closing </body> tag. */}}
+		{{ partial "footer/js" . }}
+	</body>
 
 </html>
