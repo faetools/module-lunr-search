@@ -22,6 +22,8 @@ github.com/faetools/font-font-awesome v0.0.0-20261222171156-54ffcb320a4a h1:8odd
 github.com/faetools/font-font-awesome v0.0.0-20261222171156-54ffcb320a4a/go.mod h1:9MeB9xF9E88rnoFLxOd7JU8qPz/Oc5CR8FiYjGBWvGY=
 github.com/faetools/font-font-awesome v0.0.0-20261223050912-c59bc04e91d2 h1:W/fJ2Bbw6cMZS5CaqVQ0/8Ju3beN5vEKclEWTApxckM=
 github.com/faetools/font-font-awesome v0.0.0-20261223050912-c59bc04e91d2/go.mod h1:oig6NR43JD/nrwY5YKnJkL7tKaV+5d/IuJztFkT1Vek=
+github.com/faetools/font-font-awesome v0.0.0-20261223112913-9ab2a455d1bb h1:06zBb1aUcfXiror516uWM0mYlKQNp5EcO02vuNshCAU=
+github.com/faetools/font-font-awesome v0.0.0-20261223112913-9ab2a455d1bb/go.mod h1:vsHmXtJNkiSBP3aVMGyTznwigTQRdyER7HRzEz5130w=
 github.com/faetools/module-auto-complete v0.0.0-20241224005438-915fad0bcdda h1:QYrllZWdc6Hx/ZymRLJZ1g80GgpjdEqYhInX0+hbx9Y=
 github.com/faetools/module-auto-complete v0.0.0-20241224005438-915fad0bcdda/go.mod h1:HvCyAICVSrbtb2OLMBROcxeIyk13yMoK8s2uHekdz30=
 github.com/faetools/module-auto-complete v0.0.0-20261218171217-7a026d322ad6 h1:oGaE3SsF5dvRWE8qLvBeUOLPnqJ11g2oAiUUuMBtaQ8=
