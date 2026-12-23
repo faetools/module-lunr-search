@@ -1,7 +1,7 @@
 # github.com/faetools/module-lunr-search v0.0.0-20230807224055-1c291510d422
-# github.com/faetools/module-index v0.0.0-20261222170638-13243ebe3573
-# github.com/faetools/module-jquery v0.0.0-20261223050755-5d01d81257f6
-# github.com/faetools/module-js-bundler v0.0.0-20261223004854-ce98d13360ba
-# github.com/faetools/module-auto-complete v0.0.0-20261223050925-16c3bc31cb2b
-# github.com/faetools/module-css-bundler v0.0.0-20261223004833-a284fe8c4561
+# github.com/faetools/module-index v0.0.0-20261223103607-3861fbb3749c
+# github.com/faetools/module-jquery v0.0.0-20261223104254-bbf2bf027ef9
+# github.com/faetools/module-js-bundler v0.0.0-20261223103745-18ac10bec5ac
+# github.com/faetools/module-auto-complete v0.0.0-20261223104701-91bd32292a66
+# github.com/faetools/module-css-bundler v0.0.0-20261223103826-5e6e8cede549
 # github.com/faetools/font-font-awesome v0.0.0-20261223050912-c59bc04e91d2
