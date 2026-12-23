@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Style customization on Example Lunr Site</title>
+		<link>https://example.org/basics/style-customization/</link>
+		<description>Recent content in Style customization on Example Lunr Site</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+			<lastBuildDate>Sat, 09 Apr 2016 16:50:16 +0200</lastBuildDate>
+			<atom:link href="https://example.org/basics/style-customization/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Personnalisation du style</title>
+				<link>https://example.org/basics/style-customization/_index.fr/</link>
+				<pubDate>Sat, 09 Apr 2016 16:50:16 +0200</pubDate>
+				<guid>https://example.org/basics/style-customization/_index.fr/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Hugo-theme-learn&lt;/strong&gt; a été conçu pour être aussi configurable que possible en définissant plusieurs &lt;a href=&#34;https://gohugo.io/templates/partials/&#34;&gt;partials&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Dans &lt;code&gt;themes/hugo-theme-learn/layouts/partials/&lt;/code&gt;, vous pourrez trouver tous les &lt;em&gt;partials&lt;/em&gt; définis pour ce thème. Si vous avez besoin d&amp;rsquo;écraser quelque chose, ne modifiez pas le code directement. A la place, &lt;a href=&#34;https://gohugo.io/themes/customizing/&#34;&gt;suivez cette page&lt;/a&gt;. Vous créerez alors un nouveau &lt;em&gt;partial&lt;/em&gt; dans le dossier &lt;code&gt;layouts/partials&lt;/code&gt; de votre site local. Ce &lt;em&gt;partial&lt;/em&gt; aura la priorité.&lt;/p&gt;&#xA;&lt;p&gt;Ce thème définit les &lt;em&gt;partials&lt;/em&gt; suivant :&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;em&gt;header&lt;/em&gt;: l&amp;rsquo;en-tête de la page page (contient le fil d&amp;rsquo;Ariane). &lt;em&gt;Pas voué à être écrasé&lt;/em&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;custom-header&lt;/em&gt;: En-tête personnalisé. Voué à être écrasé quand vous ajoutez des imports CSS. N&amp;rsquo;oubliez pas d&amp;rsquo;inclure la balise HTML &lt;code&gt;style&lt;/code&gt; dans votre fichier&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;footer&lt;/em&gt;: le pied-de-page de la page (contains les flèches). &lt;em&gt;Pas voué à être écrasé&lt;/em&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;custom-footer&lt;/em&gt;:  Pied-de-page personnalisé. Voué à être écrasé quand vous ajoutez du Javascript. N&amp;rsquo;oubliez pas d&amp;rsquo;inclure la balise HTML &lt;code&gt;javascript&lt;/code&gt; dans votre fichier&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;favicon&lt;/em&gt;: le favicon&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;logo&lt;/em&gt;: le logo, affiché un haut à gauche.&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;meta&lt;/em&gt;: les balises HTML meta, que vous pouvez écraser sans problème.&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;menu&lt;/em&gt;: Le menu à gauche. &lt;em&gt;Pas voué à être écrasé&lt;/em&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;menu-footer&lt;/em&gt;: Le pied-de-page du menu&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;search&lt;/em&gt;: le champ de recherche&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;toc&lt;/em&gt;: le sommaire&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;changer-le-logo&#34;&gt;Changer le logo&lt;/h2&gt;&#xA;&lt;p&gt;Créez un nouveau fichier dans &lt;code&gt;layouts/partials/&lt;/code&gt;, nommé &lt;code&gt;logo.html&lt;/code&gt;. Puis, écrivez le code HTML voulu.&#xA;Vous pourriez utiliser une balise HTML &lt;code&gt;img&lt;/code&gt; et référencer une image créée dans le dossier &lt;em&gt;static&lt;/em&gt;, voire même y coller un code SVG !&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

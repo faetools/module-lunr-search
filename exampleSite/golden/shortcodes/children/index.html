@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<head>
+	<html lang="en">
+		<title>Children | Example Lunr Site</title>
+		<meta charset="utf-8">
+			<meta name="description" content="List the child pages of a page">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="/m.min.{hash}.css" as="style"
+			integrity="{integrity}">
+		<link rel="stylesheet"
+			href="/m.min.{hash}.css"
+			integrity="{integrity}">
+	</head>
+	<body>
+<nav class="searchbox">
+	<label for="search-by">
+		<i class="fas fa-search"></i>
+	</label>
+	<input data-search-input id="search-by" type="search"
+		placeholder="Search...">
+	<span data-search-clear=""><i class="fas fa-times"></i></span>
+</nav>
+	<h2>Pages:</h2>
+	<ul>
+			<li><a href="/shortcodes/children/_index.fr/">Children (Pages filles)</a></li>
+			<li><a href="/shortcodes/children/children-1/">page 1</a></li>
+			<li><a href="/shortcodes/children/children-2/">page 2</a></li>
+			<li><a href="/shortcodes/children/children-3/">page 3</a></li>
+			<li><a href="/shortcodes/children/children-4/">page 4</a></li>
+			<li><a href="/shortcodes/children/test/">page test</a></li>
+			<li><a href="/shortcodes/children/test.fr/">page test</a></li>
+	</ul>
+<p>Use the children shortcode to list the child pages of a page and the further descendants (children&rsquo;s children). By default, the shortcode displays links to the child pages.</p>
+<h2 id="usage">Usage</h2>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left">Parameter</th>
+					<th style="text-align: left">Default</th>
+					<th style="text-align: left">Description</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left">page</td>
+					<td style="text-align: left"><em>current</em></td>
+					<td style="text-align: left">Specify the page name (section name) to display children for</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">style</td>
+					<td style="text-align: left">&ldquo;li&rdquo;</td>
+					<td style="text-align: left">Choose the style used to display descendants. It could be any HTML tag name</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">showhidden</td>
+					<td style="text-align: left">&ldquo;false&rdquo;</td>
+					<td style="text-align: left">When true, child pages hidden from the menu will be displayed</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">description</td>
+					<td style="text-align: left">&ldquo;false&rdquo;</td>
+					<td style="text-align: left">Allows you to include a short text under each page in the list. When no description exists for the page, children shortcode takes the first 70 words of your content. <a href="https://gohugo.io/content/summaries/">Read more info about summaries on gohugo.io</a></td>
+			</tr>
+			<tr>
+					<td style="text-align: left">depth</td>
+					<td style="text-align: left">1</td>
+					<td style="text-align: left">Enter a number to specify the depth of descendants to display. For example, if the value is 2, the shortcode will display 2 levels of child pages.  <strong>Tips:</strong> set 999 to get all descendants</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">sort</td>
+					<td style="text-align: left">none</td>
+					<td style="text-align: left">Sort children by <strong>Weight</strong> - to sort on menu order, <strong>Name</strong> - to sort alphabetically on menu label, <strong>Identifier</strong> - to sort alphabetically on identifier set in frontmatter, and <strong>URL</strong> - to sort by URL</td>
+			</tr>
+	</tbody>
+</table>
+<h2 id="demo">Demo</h2>
+<pre><code>{{% children  %}}
+{{% children description=&quot;true&quot; %}}
+{{% children depth=&quot;3&quot; showhidden=&quot;true&quot; %}}
+{{% children style=&quot;h2&quot; depth=&quot;3&quot; description=&quot;true&quot; %}}
+{{% children style=&quot;div&quot; depth=&quot;999&quot; %}}
+</code></pre>
+	<script src="/f.en.min.{hash}.js"
+			integrity="{integrity}"
+			defer></script>
+	</body>
+</html>

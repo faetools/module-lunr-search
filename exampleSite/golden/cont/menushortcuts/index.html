@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<head>
+	<html lang="en">
+		<title>Menu extra shortcuts | Example Lunr Site</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="/m.min.{hash}.css" as="style"
+			integrity="{integrity}">
+		<link rel="stylesheet"
+			href="/m.min.{hash}.css"
+			integrity="{integrity}">
+	</head>
+	<body>
+<nav class="searchbox">
+	<label for="search-by">
+		<i class="fas fa-search"></i>
+	</label>
+	<input data-search-input id="search-by" type="search"
+		placeholder="Search...">
+	<span data-search-clear=""><i class="fas fa-times"></i></span>
+</nav>
+<p>You can define additional menu entries or shortcuts in the navigation menu without any link to content.</p>
+<h2 id="basic-configuration">Basic configuration</h2>
+<p>Edit the website configuration <code>config.toml</code> and add a <code>[[menu.shortcuts]]</code> entry for each link your want to add.</p>
+<p>Example from the current website:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-toml" data-lang="toml"><span style="display:flex"><span>[[<span style="color:#a6e22e">menu</span>.<span style="color:#a6e22e">shortcuts</span>]]
+</span></span><span style="display:flex"><span><span style="color:#a6e22e">name</span> = <span style="color:#e6db74">&#34;&lt;i class=&#39;fab fa-github&#39;&gt;&lt;/i&gt; Github repo&#34;</span>
+</span></span><span style="display:flex"><span><span style="color:#a6e22e">identifier</span> = <span style="color:#e6db74">&#34;ds&#34;</span>
+</span></span><span style="display:flex"><span><span style="color:#a6e22e">url</span> = <span style="color:#e6db74">&#34;https://github.com/matcornic/hugo-theme-learn&#34;</span>
+</span></span><span style="display:flex"><span><span style="color:#a6e22e">weight</span> = <span style="color:#ae81ff">10</span>
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>[[<span style="color:#a6e22e">menu</span>.<span style="color:#a6e22e">shortcuts</span>]]
+</span></span><span style="display:flex"><span><span style="color:#a6e22e">name</span> = <span style="color:#e6db74">&#34;&lt;i class=&#39;fas fa-camera&#39;&gt;&lt;/i&gt; Showcases&#34;</span>
+</span></span><span style="display:flex"><span><span style="color:#a6e22e">url</span> = <span style="color:#e6db74">&#34;/showcase&#34;</span>
+</span></span><span style="display:flex"><span><span style="color:#a6e22e">weight</span> = <span style="color:#ae81ff">11</span>
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>[[<span style="color:#a6e22e">menu</span>.<span style="color:#a6e22e">shortcuts</span>]]
+</span></span><span style="display:flex"><span><span style="color:#a6e22e">name</span> = <span style="color:#e6db74">&#34;&lt;i class=&#39;fas fa-bookmark&#39;&gt;&lt;/i&gt; Hugo Documentation&#34;</span>
+</span></span><span style="display:flex"><span><span style="color:#a6e22e">identifier</span> = <span style="color:#e6db74">&#34;hugodoc&#34;</span>
+</span></span><span style="display:flex"><span><span style="color:#a6e22e">url</span> = <span style="color:#e6db74">&#34;https://gohugo.io/&#34;</span>
+</span></span><span style="display:flex"><span><span style="color:#a6e22e">weight</span> = <span style="color:#ae81ff">20</span>
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>[[<span style="color:#a6e22e">menu</span>.<span style="color:#a6e22e">shortcuts</span>]]
+</span></span><span style="display:flex"><span><span style="color:#a6e22e">name</span> = <span style="color:#e6db74">&#34;&lt;i class=&#39;fas fa-bullhorn&#39;&gt;&lt;/i&gt; Credits&#34;</span>
+</span></span><span style="display:flex"><span><span style="color:#a6e22e">url</span> = <span style="color:#e6db74">&#34;/credits&#34;</span>
+</span></span><span style="display:flex"><span><span style="color:#a6e22e">weight</span> = <span style="color:#ae81ff">30</span>
+</span></span></code></pre></div><p>By default, shortcuts are preceded by a title. This title can be disabled by setting <code>disableShortcutsTitle=true</code>.
+However, if you want to keep the title but change its value, it can be overriden by changing your local i18n translation string configuration.</p>
+<p>For example, in your local <code>i18n/en.toml</code> file, add the following content</p>
+<pre><code>[Shortcuts-Title]
+other = &quot;&lt;Your value&gt;&quot;
+</code></pre>
+<p>Read more about <a href="https://gohugo.io/extras/menus/">hugo menu</a> and <a href="https://gohugo.io/content-management/multilingual/#translation-of-strings">hugo i18n translation strings</a></p>
+<h2 id="i18n">Configuration for Multilingual mode</h2>
+<p>When using a multilingual website, you can set different menus for each language. In the <code>config.toml</code> file, prefix your menu configuration by <code>Languages.&lt;language-id&gt;</code>.</p>
+<p>Example from the current website:</p>
+<pre><code>[Languages]
+[Languages.en]
+title = &quot;Documentation for Hugo Learn Theme&quot;
+weight = 1
+languageName = &quot;English&quot;
+[[Languages.en.menu.shortcuts]]
+name = &quot;&lt;i class='fab fa-github'&gt;&lt;/i&gt; Github repo&quot;
+identifier = &quot;ds&quot;
+url = &quot;https://github.com/matcornic/hugo-theme-learn&quot;
+weight = 10
+[[Languages.en.menu.shortcuts]]
+name = &quot;&lt;i class='fas fa-camera'&gt;&lt;/i&gt; Showcases&quot;
+url = &quot;/showcase&quot;
+weight = 11
+[[Languages.en.menu.shortcuts]]
+name = &quot;&lt;i class='fas fa-bookmark'&gt;&lt;/i&gt; Hugo Documentation&quot;
+identifier = &quot;hugodoc&quot;
+url = &quot;https://gohugo.io/&quot;
+weight = 20
+[[Languages.en.menu.shortcuts]]
+name = &quot;&lt;i class='fas fa-bullhorn'&gt;&lt;/i&gt; Credits&quot;
+url = &quot;/credits&quot;
+weight = 30
+[Languages.fr]
+title = &quot;Documentation du thème Hugo Learn&quot;
+weight = 2
+languageName = &quot;Français&quot;
+[[Languages.fr.menu.shortcuts]]
+name = &quot;&lt;i class='fab fa-github'&gt;&lt;/i&gt; Repo Github&quot;
+identifier = &quot;ds&quot;
+url = &quot;https://github.com/matcornic/hugo-theme-learn&quot;
+weight = 10
+[[Languages.fr.menu.shortcuts]]
+name = &quot;&lt;i class='fas fa-camera'&gt;&lt;/i&gt; Vitrine&quot;
+url = &quot;/showcase&quot;
+weight = 11
+[[Languages.fr.menu.shortcuts]]
+name = &quot;&lt;i class='fas fa-bookmark'&gt;&lt;/i&gt; Documentation Hugo&quot;
+identifier = &quot;hugodoc&quot;
+url = &quot;https://gohugo.io/&quot;
+weight = 20
+[[Languages.fr.menu.shortcuts]]
+name = &quot;&lt;i class='fas fa-bullhorn'&gt;&lt;/i&gt; Crédits&quot;
+url = &quot;/credits&quot;
+weight = 30
+</code></pre>
+<p>Read more about <a href="https://gohugo.io/extras/menus/">hugo menu</a> and <a href="https://gohugo.io/content-management/multilingual/#menus">hugo multilingual menus</a></p>
+	<script src="/f.en.min.{hash}.js"
+			integrity="{integrity}"
+			defer></script>
+	</body>
+</html>

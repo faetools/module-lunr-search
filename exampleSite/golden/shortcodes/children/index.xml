@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Children on Example Lunr Site</title>
+		<link>https://example.org/shortcodes/children/</link>
+		<description>Recent content in Children on Example Lunr Site</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+			<atom:link href="https://example.org/shortcodes/children/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Children (Pages filles)</title>
+				<link>https://example.org/shortcodes/children/_index.fr/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/shortcodes/children/_index.fr/</guid>
+				<description>&lt;p&gt;(raw HTML omitted)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>page test</title>
+				<link>https://example.org/shortcodes/children/test/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/shortcodes/children/test/</guid>
+				<description>&lt;p&gt;This is a test demo child page&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>page test</title>
+				<link>https://example.org/shortcodes/children/test.fr/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/shortcodes/children/test.fr/</guid>
+				<description>&lt;p&gt;Ceci est une page de demo&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

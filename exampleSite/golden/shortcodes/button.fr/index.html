@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<head>
+	<html lang="en">
+		<title>Button (Bouton) | Example Lunr Site</title>
+		<meta charset="utf-8">
+			<meta name="description" content="De beaux boutons sur votre page.">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="/m.min.{hash}.css" as="style"
+			integrity="{integrity}">
+		<link rel="stylesheet"
+			href="/m.min.{hash}.css"
+			integrity="{integrity}">
+	</head>
+	<body>
+<nav class="searchbox">
+	<label for="search-by">
+		<i class="fas fa-search"></i>
+	</label>
+	<input data-search-input id="search-by" type="search"
+		placeholder="Search...">
+	<span data-search-clear=""><i class="fas fa-times"></i></span>
+</nav>
+<p>Le shortcode <em>button</em> est simplement un bouton cliquable avec une icône optionnelle.</p>
+<pre tabindex="0"><code>{{% button href=&#34;https://getgrav.org/&#34; %}}Téléchargez Grav{{% /button %}}
+{{% button href=&#34;https://getgrav.org/&#34; icon=&#34;fas fa-download&#34; %}}Téléchargez Grav avec icône{{% /button %}}
+{{% button href=&#34;https://getgrav.org/&#34; icon=&#34;fas fa-download&#34; icon-position=&#34;right&#34; %}}Téléchargez Grav avec icône à droite{{% /button %}}
+</code></pre><p>Téléchargez Grav
+Téléchargez Grav avec icône
+Téléchargez Grav avec icône à droite</p>
+	<script src="/f.en.min.{hash}.js"
+			integrity="{integrity}"
+			defer></script>
+	</body>
+</html>

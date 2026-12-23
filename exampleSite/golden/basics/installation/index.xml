@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Installation on Example Lunr Site</title>
+		<link>https://example.org/basics/installation/</link>
+		<description>Recent content in Installation on Example Lunr Site</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+			<atom:link href="https://example.org/basics/installation/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Installation</title>
+				<link>https://example.org/basics/installation/_index.fr/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/basics/installation/_index.fr/</guid>
+				<description>&lt;p&gt;Les étapes suivantes sont là pour vous aider à initialiser votre site. Si vous ne connaissez pas du tout Hugo, il est fortement conseillé de vous entrainer en suivant ce &lt;a href=&#34;https://gohugo.io/overview/quickstart/&#34;&gt;super tuto pour débutants&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;créer-votre-projet&#34;&gt;Créer votre projet&lt;/h2&gt;&#xA;&lt;p&gt;Hugo fournit une commande &lt;code&gt;new&lt;/code&gt; pour créer un nouveau site.&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;hugo new site &amp;lt;new_project&amp;gt;&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;installer-le-thème&#34;&gt;Installer le thème&lt;/h2&gt;&#xA;&lt;p&gt;Installer le thème &lt;strong&gt;Hugo-theme-learn&lt;/strong&gt; en suivant &lt;a href=&#34;https://gohugo.io/themes/installing/&#34;&gt;cette documentation&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Le repo du thème est : &lt;a href=&#34;https://github.com/matcornic/hugo-theme-learn.git&#34;&gt;https://github.com/matcornic/hugo-theme-learn.git&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Sinon, vous pouvez &lt;a href=&#34;https://github.com/matcornic/hugo-theme-learn/archive/master.zip&#34;&gt;télécharger le thème sous forme d&amp;rsquo;un fichier .zip&lt;/a&gt; et extrayez le dans votre dossier de thèmes.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
