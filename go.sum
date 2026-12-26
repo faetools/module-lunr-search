@@ -42,6 +42,8 @@ github.com/faetools/font-font-awesome v0.0.0-20261224235410-0e3c2f9da5bf h1:CSPp
 github.com/faetools/font-font-awesome v0.0.0-20261224235410-0e3c2f9da5bf/go.mod h1:kEwRcl9Hbn4afrW3oMYmlJhl9TuYS1TsVwjzxHZatOg=
 github.com/faetools/font-font-awesome v0.0.0-20261225031059-91a43e75d6e7 h1:rEcD5tHOTYkTizN32ysMbLGqitdSvcirLb4lgq0wlHw=
 github.com/faetools/font-font-awesome v0.0.0-20261225031059-91a43e75d6e7/go.mod h1:f7SyTHCEbOtO8QprYG1tsSqA27mtcqvMrFNQ/5kXWX8=
+github.com/faetools/font-font-awesome v0.0.0-20261226150438-2f0073715ca1 h1:rDsDbW8mYrFOEHWlxHL0UdaKajFBcMr2wmJbtCV7FLg=
+github.com/faetools/font-font-awesome v0.0.0-20261226150438-2f0073715ca1/go.mod h1:f7SyTHCEbOtO8QprYG1tsSqA27mtcqvMrFNQ/5kXWX8=
 github.com/faetools/module-auto-complete v0.0.0-20241224005438-915fad0bcdda h1:QYrllZWdc6Hx/ZymRLJZ1g80GgpjdEqYhInX0+hbx9Y=
 github.com/faetools/module-auto-complete v0.0.0-20241224005438-915fad0bcdda/go.mod h1:HvCyAICVSrbtb2OLMBROcxeIyk13yMoK8s2uHekdz30=
 github.com/faetools/module-auto-complete v0.0.0-20261218171217-7a026d322ad6 h1:oGaE3SsF5dvRWE8qLvBeUOLPnqJ11g2oAiUUuMBtaQ8=
@@ -90,6 +92,8 @@ github.com/faetools/module-auto-complete v0.0.0-20261225031100-4cfad3a8c971 h1:S
 github.com/faetools/module-auto-complete v0.0.0-20261225031100-4cfad3a8c971/go.mod h1:7Lykwuv7xSzfezTviLk5CR3EhTcraDYmGUZAnwOD3DQ=
 github.com/faetools/module-auto-complete v0.0.0-20261225110314-a1958e4bd51a h1:M0op4Th6gO25DjaSBHLDyzRAFiIGU0cdTwkSnonsL9s=
 github.com/faetools/module-auto-complete v0.0.0-20261225110314-a1958e4bd51a/go.mod h1:zY89QlNz4iRo3IU30d7G5EjtG+fdW0AvXRAMs8yY5tQ=
+github.com/faetools/module-auto-complete v0.0.0-20261226152208-fc4794d32939 h1:zKiMVgYB7eKhHWpp3/OTZxIlJOPiy2QdGQr6V9mVQjY=
+github.com/faetools/module-auto-complete v0.0.0-20261226152208-fc4794d32939/go.mod h1:zY89QlNz4iRo3IU30d7G5EjtG+fdW0AvXRAMs8yY5tQ=
 github.com/faetools/module-css-bundler v0.0.0-20241224005301-6c1c2d2eee90 h1:eWYRprPKyeoK7gsblPMiFyx9KnmLFH7YvLbFSu/Heuw=
 github.com/faetools/module-css-bundler v0.0.0-20241224005301-6c1c2d2eee90/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
 github.com/faetools/module-css-bundler v0.0.0-20261219230631-197e4744643f h1:j75t2ggnPEk5KJZGxcwYuK9DtREvbMEMz77iQQTy2pQ=
