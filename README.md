@@ -3,6 +3,43 @@
 
 [![Template Reference](https://img.shields.io/badge/reference-templates-blue)](docs/reference.md) ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen)
 
+<h3 align="center">Search a Hugo site as you type</h3>
+
+A Hugo module with a search box that suggests pages while the reader types. It searches titles, tags and text with [Lunr](https://lunrjs.com), in that order of weight, and forgives small typing mistakes. Everything runs in the reader's browser: no server, no account, no outside service.
+
+## Usage
+
+Import the module in the configuration of the site or module:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/module-lunr-search
+```
+
+The search reads the list of pages that [module-index](https://github.com/faetools/module-index) writes, so the home page needs a JSON version:
+
+```yaml
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+```
+
+Then put the box into a page with the shortcode `{{< search >}}`, or into a layout, once per page:
+
+```go-html-template
+{{ partial "search" . }}
+```
+
+Each page also needs the bundles of [module-css-bundler](https://github.com/faetools/module-css-bundler) and [module-js-bundler](https://github.com/faetools/module-js-bundler): `{{ partial "head/css" . }}` in its head and `{{ partial "footer/js" . }}` at its end.
+
+## Credits
+
+The search script grew out of the one in [hugo-theme-learn](https://github.com/matcornic/hugo-theme-learn), under the [MIT licence](exampleSite/LICENSE.md). Lunr is under the MIT licence too.
+
 ## Additional Information
 
 - [**Template Reference**](docs/reference.md): the partials, shortcodes and render hooks, as their contracts document them.
+- [**Roadmap**](docs/roadmap.md): what is planned and not yet done.
