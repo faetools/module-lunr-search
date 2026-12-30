@@ -5,7 +5,7 @@ go 1.23.2
 replace github.com/faetools/module-lunr-search => ../
 
 require (
-	github.com/faetools/font-font-awesome v0.0.0-20261230050444-cd984527819e // indirect
+	github.com/faetools/font-font-awesome v0.0.0-20261230170307-0d40a5232712 // indirect
 	github.com/faetools/module-auto-complete v0.0.0-20261230050446-cd3437c8b81e // indirect
 	github.com/faetools/module-css-bundler v0.0.0-20261230050145-913b9a8c7b98 // indirect
 	github.com/faetools/module-index v0.0.0-20261229204616-045c728dfa6d // indirect
